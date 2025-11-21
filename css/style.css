@@ -1,0 +1,49 @@
+/* ===== Mobile (default) ===== */
+body {
+  font-family: Arial, sans-serif;
+}
+
+main div {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+main div img {
+  width: 100%;
+  height: auto;
+}
+
+main div {
+  text-align: center;
+}
+
+
+/* ===== Tablet View — min-width: 772px ===== */
+@media (min-width: 772px) {
+  main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  main div {
+    width: 45vw;     /* 45% viewport width */
+  }
+
+  main div img {
+    max-height: 30vh;   /* 30% viewport height */
+    width: 100%;
+    object-fit: cover;
+  }
+}
+
+
+/* ===== Large Screen View — min-width: 998px ===== */
+@media (min-width: 998px) {
+
+  main div {
+    width: 30vw;     /* 30% viewport width */
+  }
+
+}
